@@ -1,0 +1,9 @@
+# © 2026 Digital - Creative - Impact. Alle Rechte vorbehalten.
+/07_Backups/*
+!/07_Backups/COPYRIGHT_URHEBERRECHT.txt
+/08_Exporte_ZIP/*
+!/08_Exporte_ZIP/COPYRIGHT_URHEBERRECHT.txt
+/09_Temporäre_Dateien/*
+!/09_Temporäre_Dateien/COPYRIGHT_URHEBERRECHT.txt
+__pycache__/
+.env
